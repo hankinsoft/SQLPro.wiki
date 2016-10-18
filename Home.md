@@ -1,5 +1,5 @@
-# Changelogs #
-## [SQLPro for MSSQL](SQLProMSSQLChangelog) ##
+# FAQ #
+* [Keyboard shortcuts](Keyboard shortcuts)
 
 # Sections #
 ## [FreeTDS](FreeTDS) ##
