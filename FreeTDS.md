@@ -9,11 +9,3 @@ The quickest way to get FreeTDS running on your system is via [homebrew](http://
 2. `brew install freetds`
 
 At this point, the FreeTDS component is now available on your system.
-
-### Building via Xcode ###
-
-## How to replace FreeTDS.dylib in SQLPro ##
-If you would like to use your own copy of FreeTDS.dylib in SQLPro, you may use the following steps.
-
-1. You must request an unsigned build of the specific product from kyle @ hankinsoft.com. An unsigned build is required as the FreeTDS.dylib which you have build will not have a valid signature for use with SQLPro.
-2. Navigate to the `` path in the SQLPro.app. Here you will find the FreeTDS.dylib which is bundled with SQLPro.
