@@ -16,6 +16,7 @@
 * **Cmd + -** Comment/Uncomment query. (Selection based).
 * **Cmd + Shift + K** Format query.
 * **Cmd + Shift + G** Goto line.
+* **Esc** Show/hide autocomplete.
 
 # Database Tree #
 * **Cmd + Down** Default action for current item. (Action depends on selected node).
