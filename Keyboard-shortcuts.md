@@ -16,7 +16,7 @@
 * **Cmd + -** Comment/Uncomment query. (Selection based).
 * **Cmd + Shift + K** Format query.
 * **Cmd + Shift + G** Goto line.
-* **Ctrl** + ]** Move to matching bracket.
+* **Ctrl + ]** Move to matching bracket.
 * **Esc** Show/hide autocomplete.
 
 # Database Tree #
