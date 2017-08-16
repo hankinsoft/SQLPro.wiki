@@ -12,4 +12,4 @@ Once you have the above details, enter them in the connection dialog as shown be
 
 <img src="http://i.imgur.com/1usvcoC.png" />
 
-When finished press the save button.
+When finished press the save button, followed by the connect button on the next screen.
