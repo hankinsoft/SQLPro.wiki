@@ -6,5 +6,8 @@
 * [Importing data](Importing-data)
 * [License](License)
 
+# Common Issues #
+* [Mac App Store Purchase asking for license key?](MAS-license-key)
+
 # General #
 * [FreeTDS](FreeTDS)
