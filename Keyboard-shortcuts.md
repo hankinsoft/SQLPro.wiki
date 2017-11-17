@@ -21,5 +21,5 @@
 
 # Database Tree #
 * **Cmd + Down** Default action for current item. (Action depends on selected node).
-* **Cmd + Down** Secondary action for current item. (Action depends on selected node).
+* **Cmd + Right** Secondary action for current item. (Action depends on selected node).
 * **Cmd + L** Hide/show database tree.
