@@ -10,3 +10,5 @@ By default, SQLPro disables system databases for Microsoft SQL Server. They can 
 
 #### SQLPro Studio (Setapp)
 > defaults write com.hankinsoft.sqlpro-studio-setapp ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
+
+You will need to close and re-launch the application to see the system databases.
