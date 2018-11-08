@@ -2,8 +2,11 @@
 
 By default, SQLPro disables system databases for Microsoft SQL Server. They can be restored by running a terminal command. The command you run depends on which version of SQLPro you are using.
 
-## SQLPro for MSSQL
+#### SQLPro for MSSQL
+> defaults write com.hankinsoft.osx.tinysqlstudio ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
 
-## SQLPro Studio
+#### SQLPro Studio
+> defaults write com.hankinsoft.ios.sqlpro-studio ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
 
-## SQLPro Studio (Setapp)
+#### SQLPro Studio (Setapp)
+> defaults write com.hankinsoft.sqlpro-studio-setapp ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
