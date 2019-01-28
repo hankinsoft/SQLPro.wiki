@@ -5,6 +5,7 @@
 * [Exporting data](Exporting-data)
 * [Importing data](Importing-data)
 * [License](License)
+* [Cancel Subscriptions](Cancel-Subscriptions)
 
 # Common Issues #
 * [Mac App Store Purchase asking for license key?](MAS-license-key)
