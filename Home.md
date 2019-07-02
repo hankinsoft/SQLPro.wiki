@@ -10,7 +10,7 @@
 * [Mac App Store Purchase asking for license key?](MAS-license-key)
 * [Oracle oid generation failed](Oracle-OID-Generation-Failed)
 * [SQL Server - System databases](SQL-Server-System-Databases)
-* [App-Store-Subscription-not-Renewing](App Store subscriptions not being recognized)
+* [App Store subscriptions not being recognized](App-Store-Subscription-not-Renewing)
 
 # General #
 * [FreeTDS](FreeTDS)
