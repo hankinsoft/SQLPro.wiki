@@ -8,5 +8,5 @@ When the option is disabled, no `Current query` background highlighting will occ
 ## Enabled (as default)
 When enabled, the `Current query` will have a slight highlight. The default run query button will still be `Run all`, however the dropdown will contain a `Run current` option.
 
-## Enabled (not as default)
+## Enabled (but not default)
 The `Current query` will have a slight highlight. The default run query button will still be `Run current`, however the dropdown will contain a `Run all` option.
