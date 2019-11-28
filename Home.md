@@ -5,6 +5,7 @@
 * [Importing data](Importing-data)
 * [License](License)
 * [Cancel Subscriptions](Cancel-Subscriptions)
+* [Execute query in cursor range](Execute-query-in-cursor-range)
 
 # Common Issues #
 * [Mac App Store Purchase asking for license key?](MAS-license-key)
