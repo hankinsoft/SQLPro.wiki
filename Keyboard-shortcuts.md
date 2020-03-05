@@ -11,7 +11,7 @@
 # Query Tab #
 * **Cmd + E** Run the current query.
 * **Cmd + Shift + H** Display the history popup.
-* **Cmd + Shift + H** Display the database selector popup.
+* **Cmd + Shift + D** Display the database selector popup.
 * **Cmd + K** Hide/show the results grid.
 * **Cmd + -** Comment/Uncomment query. (Selection based).
 * **Cmd + Shift + K** Format query.
