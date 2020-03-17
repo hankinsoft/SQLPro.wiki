@@ -4,7 +4,7 @@ By default, SQLPro disables system databases for Microsoft SQL Server. They can 
 > defaults write com.hankinsoft.osx.tinysqlstudio ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
 
 #### SQLPro Studio
-> defaults com.hankinsoft.osx.sqlprostudio ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
+> defaults write com.hankinsoft.osx.sqlprostudio ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
 
 #### SQLPro Studio (Setapp)
 > defaults write com.hankinsoft.sqlpro-studio-setapp ApplicationPreference-DisplayMSSQLSystemDatabases -bool YES
